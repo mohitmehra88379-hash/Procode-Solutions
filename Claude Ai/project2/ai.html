@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Procode Solution — Learn to Build. Train to Ship.</title>
+<meta name="description" content="Procode Solution is a technology training institute offering job-ready courses in web development, app development, data science, cloud and cybersecurity.">
+
+<link rel="stylesheet" href="./ai.css">
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<!-- AOS (scroll animation library) -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+ 
+</head>
+<body>
+ 
+<!-- ============ PRELOADER ============ -->
+<div id="preloader">
+  <div class="pl-logo">Procode<span>.</span></div>
+  <div class="pl-bar"><div class="pl-bar-fill"></div></div>
+</div>
+ 
+<div id="progressBar"></div>
+<canvas id="confettiCanvas"></canvas>
+ 
+<div id="lightbox">
+  <div class="lb-inner">
+    <button class="lb-close" aria-label="Close">&times;</button>
+    <div class="lb-content"></div>
+  </div>
+</div>
+ 
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-pc" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand navbar-brand-pc" href="#top">Procode<span class="dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="#mentors">Mentors</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-brand btn-sm" href="#pricing">Enroll Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+ 
+<!-- ============ HERO ============ -->
+<header class="hero-pc" id="top">
+  <canvas id="particleCanvas"></canvas>
+  <div class="container position-relative">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-up">
+        <div class="eyebrow">TECH TRAINING INSTITUTE</div>
+        <h1>Learn to build. <br><span class="grad">Train to ship.</span></h1>
+        <p class="text-muted-2 mt-3 fs-5" style="max-width:480px;">Procode Solution trains beginners and working professionals in web development, data science, cloud and cybersecurity — with real projects and placement support, not just video lectures.</p>
+        <div class="d-flex gap-3 mt-4 flex-wrap">
+          <a href="#courses" class="btn btn-brand">Explore Courses</a>
+          <a href="#contact" class="btn btn-brand-outline">Book Free Counseling</a>
+        </div>
+        <div class="hero-stats-mini flex-wrap">
+          <div class="item"><div class="n" data-count="6400">0</div><div class="l">STUDENTS TRAINED</div></div>
+          <div class="item"><div class="n" data-count="92" data-suffix="%">0</div><div class="l">PLACEMENT RATE</div></div>
+          <div class="item"><div class="n" data-count="180" data-suffix="+">0</div><div class="l">HIRING PARTNERS</div></div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="150">
+        <div class="position-relative" style="max-width:460px; margin:0 auto;">
+          <div class="code-window">
+            <div class="code-titlebar">
+              <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+              <span class="fname">career.js</span>
+            </div>
+            <div class="code-body"><span id="typedCode"></span><span class="caret">&nbsp;</span></div>
+          </div>
+          <div class="badge-float">
+            <div class="ic"><i class="bi bi-patch-check-fill"></i></div>
+            <div>
+              <div style="font-weight:700; font-size:.85rem;">Certified</div>
+              <div style="font-size:.72rem; color:var(--pc-muted);">Industry-recognized</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+ 
+<!-- ============ MARQUEE ============ -->
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>NimbusCloud</span><span>Vertex Labs</span><span>Northgate Systems</span><span>Loopwire</span><span>Bramble Tech</span><span>Cedar Analytics</span><span>Fennel Software</span><span>Anchorbyte</span>
+    <span>NimbusCloud</span><span>Vertex Labs</span><span>Northgate Systems</span><span>Loopwire</span><span>Bramble Tech</span><span>Cedar Analytics</span><span>Fennel Software</span><span>Anchorbyte</span>
+  </div>
+</div>
+ 
+<!-- ============ ABOUT / STATS ============ -->
+<section class="section-pad" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="eyebrow">ABOUT PROCODE</div>
+        <h2 class="mb-3">A training institute built by engineers, not marketers.</h2>
+        <p class="text-muted-2">Procode Solution was founded by a team of working software engineers who were tired of seeing bootcamp graduates who could recite syntax but couldn't ship a feature. Every course here is built around real projects, code review, and the tools teams actually use on the job.</p>
+        <p class="text-muted-2">We keep batches small, pair every student with a mentor, and don't consider a course finished until you've shipped something you're proud to show in an interview.</p>
+        <a href="#courses" class="btn btn-brand-outline mt-2">See how we teach <i class="bi bi-arrow-right ms-1"></i></a>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="row g-4">
+          <div class="col-6 col-md-3">
+            <div class="stat-card"><div class="num" data-count="6400">0</div><div class="lbl">STUDENTS</div></div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card"><div class="num" data-count="38">0</div><div class="lbl">COURSES</div></div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card"><div class="num" data-count="120" data-suffix="+">0</div><div class="lbl">MENTORS</div></div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card"><div class="num" data-count="9">0</div><div class="lbl">YEARS</div></div>
+          </div>
+        </div>
+        <div class="row g-4 mt-1">
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="0">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="bi bi-laptop"></i></div>
+              <h5 class="h6">Live Cohorts</h5>
+              <p class="text-muted-2 small mb-0">Real-time classes, not pre-recorded playlists.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="bi bi-people"></i></div>
+              <h5 class="h6">1:1 Mentorship</h5>
+              <p class="text-muted-2 small mb-0">Every student is paired with an industry mentor.</p>
+            </div>
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="bi bi-briefcase"></i></div>
+              <h5 class="h6">Placement Support</h5>
+              <p class="text-muted-2 small mb-0">Resume, mock interviews, hiring-partner intros.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="section-pad bg-navy" style="clip-path:polygon(0 4%,100% 0,100% 96%,0 100%);">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="eyebrow justify-content-center">WHY PROCODE</div>
+        <h2 class="text-white">Everything a self-taught course leaves out.</h2>
+        <p style="color:#B9BEE6;">Video courses teach syntax. We teach you how to work like an engineer.</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+        <div class="feature-card h-100">
+          <div class="feature-icon"><i class="bi bi-code-slash"></i></div>
+          <h5 class="h6">Project-Based Curriculum</h5>
+          <p class="text-muted-2 small mb-0">Ship 6+ real projects for your portfolio, not toy exercises.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="feature-card h-100">
+          <div class="feature-icon"><i class="bi bi-git"></i></div>
+          <h5 class="h6">Real Dev Workflow</h5>
+          <p class="text-muted-2 small mb-0">Git, code review, CI/CD and agile sprints from week one.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="feature-card h-100">
+          <div class="feature-icon"><i class="bi bi-person-check"></i></div>
+          <h5 class="h6">Small Batch Sizes</h5>
+          <p class="text-muted-2 small mb-0">Capped at 20 students so mentors actually know your work.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="feature-card h-100">
+          <div class="feature-icon"><i class="bi bi-graph-up-arrow"></i></div>
+          <h5 class="h6">Placement Cell</h5>
+          <p class="text-muted-2 small mb-0">Dedicated team running mock interviews and referrals.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ COURSES ============ -->
+<section class="section-pad" id="courses">
+  <div class="container">
+    <div class="row justify-content-between align-items-end mb-5">
+      <div class="col-lg-7" data-aos="fade-up">
+        <div class="eyebrow">COURSES</div>
+        <h2>Pick a track, not just a class.</h2>
+        <p class="text-muted-2">Every track combines core fundamentals, tooling, and a capstone project reviewed by a mentor.</p>
+      </div>
+    </div>
+ 
+    <div class="course-tabs" data-aos="fade-up">
+      <ul class="nav nav-pills mb-4" id="courseTabs" role="tablist">
+        <li class="nav-item" role="presentation"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-web" type="button">Web Development</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-app" type="button">App Development</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-data" type="button">Data Science</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-cloud" type="button">Cloud &amp; DevOps</button></li>
+        <li class="nav-item" role="presentation"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-sec" type="button">Cybersecurity</button></li>
+      </ul>
+ 
+      <div class="tab-content">
+        <div class="tab-pane fade show active" id="tab-web">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Beginner</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#EDEBFF"/><circle cx="60" cy="65" r="26" fill="#4640DE" opacity=".7"/><circle cx="150" cy="40" r="16" fill="#FFB020" opacity=".8"/><circle cx="240" cy="85" r="20" fill="#00C08B" opacity=".7"/></svg></div>
+                <div class="body">
+                  <h5>Full-Stack Web Dev</h5>
+                  <p>HTML, CSS, JavaScript, React and Node — build and deploy a full application.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 16 weeks</span><span class="price">$899</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Intermediate</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#E9F9F3"/><circle cx="80" cy="50" r="22" fill="#00C08B" opacity=".7"/><circle cx="200" cy="80" r="26" fill="#4640DE" opacity=".6"/></svg></div>
+                <div class="body">
+                  <h5>Frontend Specialization</h5>
+                  <p>Advanced React, state management, testing, accessibility and performance.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 10 weeks</span><span class="price">$649</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Intermediate</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#FFF3E0"/><circle cx="100" cy="70" r="24" fill="#FFB020" opacity=".8"/><circle cx="220" cy="45" r="18" fill="#4640DE" opacity=".6"/></svg></div>
+                <div class="body">
+                  <h5>Backend &amp; APIs</h5>
+                  <p>Node.js, databases, REST &amp; GraphQL APIs, authentication and deployment.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 12 weeks</span><span class="price">$729</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="tab-pane fade" id="tab-app">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Beginner</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#EDEBFF"/><rect x="120" y="20" width="60" height="95" rx="10" fill="#4640DE" opacity=".65"/></svg></div>
+                <div class="body">
+                  <h5>Android Development</h5>
+                  <p>Kotlin fundamentals and native Android app design and publishing.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 14 weeks</span><span class="price">$799</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Beginner</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#E9F9F3"/><rect x="120" y="20" width="60" height="95" rx="10" fill="#00C08B" opacity=".7"/></svg></div>
+                <div class="body">
+                  <h5>iOS Development</h5>
+                  <p>Swift and SwiftUI for building and shipping to the App Store.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 14 weeks</span><span class="price">$799</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Intermediate</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#FFF3E0"/><rect x="120" y="20" width="60" height="95" rx="10" fill="#FFB020" opacity=".75"/></svg></div>
+                <div class="body">
+                  <h5>Cross-Platform (React Native)</h5>
+                  <p>One codebase, both platforms — ship faster with React Native.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 10 weeks</span><span class="price">$679</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="tab-pane fade" id="tab-data">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Beginner</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#EDEBFF"/><rect x="40" y="70" width="24" height="40" fill="#4640DE"/><rect x="90" y="45" width="24" height="65" fill="#8B7CFF"/><rect x="140" y="20" width="24" height="90" fill="#4640DE"/></svg></div>
+                <div class="body">
+                  <h5>Data Analytics with Python</h5>
+                  <p>Pandas, SQL, and dashboarding for turning raw data into decisions.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 12 weeks</span><span class="price">$749</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Advanced</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#E9F9F3"/><circle cx="90" cy="65" r="30" fill="none" stroke="#00C08B" stroke-width="3"/><circle cx="90" cy="65" r="14" fill="#00C08B"/></svg></div>
+                <div class="body">
+                  <h5>Machine Learning</h5>
+                  <p>Supervised &amp; unsupervised learning, model deployment fundamentals.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 16 weeks</span><span class="price">$999</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Intermediate</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#FFF3E0"/><path d="M20 100 L80 60 L140 90 L200 40 L280 70" stroke="#FFB020" stroke-width="3" fill="none"/></svg></div>
+                <div class="body">
+                  <h5>Data Visualization</h5>
+                  <p>Tell stories with data using modern BI tools and charting libraries.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 8 weeks</span><span class="price">$549</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="tab-pane fade" id="tab-cloud">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Intermediate</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#EDEBFF"/><ellipse cx="150" cy="70" rx="70" ry="30" fill="#4640DE" opacity=".5"/></svg></div>
+                <div class="body">
+                  <h5>Cloud Fundamentals (AWS)</h5>
+                  <p>Core services, IAM, storage, and deploying production workloads.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 10 weeks</span><span class="price">$699</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Advanced</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#E9F9F3"/><rect x="60" y="40" width="50" height="50" fill="#00C08B" opacity=".7"/><rect x="130" y="40" width="50" height="50" fill="#4640DE" opacity=".5"/><rect x="200" y="40" width="50" height="50" fill="#FFB020" opacity=".7"/></svg></div>
+                <div class="body">
+                  <h5>Docker &amp; Kubernetes</h5>
+                  <p>Containerize and orchestrate applications the way production teams do.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 8 weeks</span><span class="price">$649</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Intermediate</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#FFF3E0"/><path d="M30 90 h240 M60 60 v40 M120 40 v60 M180 55 v45 M240 70 v30" stroke="#FFB020" stroke-width="3"/></svg></div>
+                <div class="body">
+                  <h5>CI/CD Pipelines</h5>
+                  <p>Automate build, test, and deploy with modern DevOps pipelines.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 6 weeks</span><span class="price">$499</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="tab-pane fade" id="tab-sec">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Beginner</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#EDEBFF"/><path d="M150 25 L190 40 V75 C190 100 172 112 150 118 C128 112 110 100 110 75 V40 Z" fill="#4640DE" opacity=".6"/></svg></div>
+                <div class="body">
+                  <h5>Security Fundamentals</h5>
+                  <p>Threat modeling, network basics, and secure coding practices.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 8 weeks</span><span class="price">$599</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Advanced</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#E9F9F3"/><circle cx="150" cy="65" r="35" fill="none" stroke="#00C08B" stroke-width="3" stroke-dasharray="6 5"/></svg></div>
+                <div class="body">
+                  <h5>Ethical Hacking</h5>
+                  <p>Penetration testing methodology in a fully legal lab environment.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 12 weeks</span><span class="price">$899</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="course-card">
+                <div class="thumb"><span class="level">Intermediate</span><svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#FFF3E0"/><rect x="110" y="45" width="80" height="55" rx="6" fill="#FFB020" opacity=".7"/></svg></div>
+                <div class="body">
+                  <h5>Cloud Security</h5>
+                  <p>Securing modern cloud infrastructure, IAM policy, and compliance.</p>
+                  <div class="course-meta"><span><i class="bi bi-clock"></i> 8 weeks</span><span class="price">$629</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ ROADMAP ============ -->
+<section class="section-pad" style="background:var(--pc-surface);">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="eyebrow justify-content-center">HOW IT WORKS</div>
+        <h2>From enrollment to offer letter.</h2>
+      </div>
+    </div>
+    <div class="row g-5">
+      <div class="col-md-3 roadmap-step" data-aos="fade-up" data-aos-delay="0">
+        <div class="roadmap-connector"></div>
+        <span class="num">01</span>
+        <h5>Enroll &amp; Assess</h5>
+        <p>Free counseling call and a short skill assessment to place you in the right batch.</p>
+      </div>
+      <div class="col-md-3 roadmap-step" data-aos="fade-up" data-aos-delay="100">
+        <div class="roadmap-connector"></div>
+        <span class="num">02</span>
+        <h5>Learn Live</h5>
+        <p>Live classes with mentors, weekly assignments, and code review.</p>
+      </div>
+      <div class="col-md-3 roadmap-step" data-aos="fade-up" data-aos-delay="200">
+        <div class="roadmap-connector"></div>
+        <span class="num">03</span>
+        <h5>Build Projects</h5>
+        <p>Ship a capstone project mentors treat like a real production codebase.</p>
+      </div>
+      <div class="col-md-3 roadmap-step" data-aos="fade-up" data-aos-delay="300">
+        <span class="num">04</span>
+        <h5>Get Placed</h5>
+        <p>Mock interviews, resume review, and warm intros to hiring partners.</p>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ MENTORS ============ -->
+<section class="section-pad" id="mentors">
+  <div class="container">
+    <div class="row justify-content-between align-items-end mb-5" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="eyebrow">MENTORS</div>
+        <h2>Taught by people who ship code for a living.</h2>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+        <div class="mentor-card">
+          <div class="mentor-photo"><svg viewBox="0 0 300 300"><rect width="300" height="300" fill="#EDEBFF"/><circle cx="150" cy="120" r="55" fill="#4640DE" opacity=".8"/><rect x="70" y="200" width="160" height="140" fill="#161B45"/></svg></div>
+          <div class="mentor-info">
+            <h6 class="mb-0 fw-bold">Ravi Kapoor</h6>
+            <div class="role">Senior Full-Stack Engineer</div>
+            <div class="mentor-social"><a href="#"><i class="bi bi-linkedin"></i></a><a href="#"><i class="bi bi-github"></i></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="mentor-card">
+          <div class="mentor-photo"><svg viewBox="0 0 300 300"><rect width="300" height="300" fill="#E9F9F3"/><circle cx="150" cy="120" r="55" fill="#00C08B" opacity=".8"/><rect x="70" y="200" width="160" height="140" fill="#161B45"/></svg></div>
+          <div class="mentor-info">
+            <h6 class="mb-0 fw-bold">Sofia Marin</h6>
+            <div class="role">Data Science Lead</div>
+            <div class="mentor-social"><a href="#"><i class="bi bi-linkedin"></i></a><a href="#"><i class="bi bi-github"></i></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="mentor-card">
+          <div class="mentor-photo"><svg viewBox="0 0 300 300"><rect width="300" height="300" fill="#FFF3E0"/><circle cx="150" cy="120" r="55" fill="#FFB020" opacity=".85"/><rect x="70" y="200" width="160" height="140" fill="#161B45"/></svg></div>
+          <div class="mentor-info">
+            <h6 class="mb-0 fw-bold">Daniel Osei</h6>
+            <div class="role">Cloud &amp; DevOps Architect</div>
+            <div class="mentor-social"><a href="#"><i class="bi bi-linkedin"></i></a><a href="#"><i class="bi bi-github"></i></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="mentor-card">
+          <div class="mentor-photo"><svg viewBox="0 0 300 300"><rect width="300" height="300" fill="#EDEBFF"/><circle cx="150" cy="120" r="55" fill="#4640DE" opacity=".6"/><rect x="70" y="200" width="160" height="140" fill="#161B45"/></svg></div>
+          <div class="mentor-info">
+            <h6 class="mb-0 fw-bold">Hana Ito</h6>
+            <div class="role">Security Engineer</div>
+            <div class="mentor-social"><a href="#"><i class="bi bi-linkedin"></i></a><a href="#"><i class="bi bi-github"></i></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section-pad bg-navy" style="clip-path:polygon(0 3%,100% 0,100% 100%,0 97%);">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="eyebrow justify-content-center">SUCCESS STORIES</div>
+        <h2 class="text-white">Students who made the switch.</h2>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="testi-card">
+          <div class="quote-mark">"</div>
+          <p class="msg">I had zero coding background. Six months later I'm working as a frontend developer at a startup. The mentor reviews made all the difference.</p>
+          <div class="testi-who">
+            <div class="av"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#EDEBFF"/><circle cx="50" cy="40" r="18" fill="#4640DE"/></svg></div>
+            <div><div class="name">Amelia Ross</div><div class="role">Frontend Developer</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="testi-card">
+          <div class="quote-mark">"</div>
+          <p class="msg">The Cloud &amp; DevOps track got me from "what is a container" to deploying pipelines at work in under three months.</p>
+          <div class="testi-who">
+            <div class="av"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#E9F9F3"/><circle cx="50" cy="40" r="18" fill="#00C08B"/></svg></div>
+            <div><div class="name">Victor Chen</div><div class="role">DevOps Engineer</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="testi-card">
+          <div class="quote-mark">"</div>
+          <p class="msg">What sold me was the placement cell — mock interviews every week until I was actually ready, not just "done with the syllabus."</p>
+          <div class="testi-who">
+            <div class="av"><svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#FFF3E0"/><circle cx="50" cy="40" r="18" fill="#FFB020"/></svg></div>
+            <div><div class="name">Priya Shah</div><div class="role">Data Analyst</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ PRICING ============ -->
+<section class="section-pad" id="pricing">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="eyebrow justify-content-center">PRICING</div>
+        <h2>Simple plans, no hidden fees.</h2>
+        <p class="text-muted-2">Payment plans and scholarships available — ask during your free counseling call.</p>
+      </div>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="pricing-card">
+          <h5>Self-Paced</h5>
+          <div class="price">$299<span>/course</span></div>
+          <p class="text-muted-2 small">Best for disciplined learners who want flexibility.</p>
+          <ul>
+            <li><i class="bi bi-check-circle-fill"></i> Full course materials</li>
+            <li><i class="bi bi-check-circle-fill"></i> Community forum access</li>
+            <li><i class="bi bi-check-circle-fill"></i> Certificate on completion</li>
+          </ul>
+          <a href="#contact" class="btn btn-brand-outline mt-auto">Get Started</a>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="pricing-card featured">
+          <span class="tag">Most Popular</span>
+          <h5>Live Cohort</h5>
+          <div class="price">$699<span>/track</span></div>
+          <p class="text-muted-2 small">Live classes, mentor reviews, and placement support.</p>
+          <ul>
+            <li><i class="bi bi-check-circle-fill"></i> Live instructor-led classes</li>
+            <li><i class="bi bi-check-circle-fill"></i> 1:1 mentor code review</li>
+            <li><i class="bi bi-check-circle-fill"></i> Capstone project</li>
+            <li><i class="bi bi-check-circle-fill"></i> Placement cell access</li>
+          </ul>
+          <a href="#contact" class="btn btn-brand mt-auto">Enroll Now</a>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="pricing-card">
+          <h5>Career Track</h5>
+          <div class="price">$1499<span>/program</span></div>
+          <p class="text-muted-2 small">Multiple courses bundled into a full career switch plan.</p>
+          <ul>
+            <li><i class="bi bi-check-circle-fill"></i> 3 combined courses</li>
+            <li><i class="bi bi-check-circle-fill"></i> Dedicated career coach</li>
+            <li><i class="bi bi-check-circle-fill"></i> Guaranteed interview referrals</li>
+          </ul>
+          <a href="#contact" class="btn btn-brand-outline mt-auto">Talk to Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ GALLERY ============ -->
+<section class="section-pad" style="background:var(--pc-surface);">
+  <div class="container">
+    <div class="row justify-content-between align-items-end mb-5" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="eyebrow">CAMPUS LIFE</div>
+        <h2>Inside the labs.</h2>
+      </div>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="0">
+        <div class="gal-item" style="aspect-ratio:1/1;"><svg viewBox="0 0 300 300"><rect width="300" height="300" fill="#EDEBFF"/><circle cx="150" cy="150" r="60" fill="#4640DE" opacity=".6"/></svg><div class="ov"><span>Coding lab</span></div></div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="gal-item" style="aspect-ratio:1/1;"><svg viewBox="0 0 300 300"><rect width="300" height="300" fill="#E9F9F3"/><circle cx="150" cy="150" r="60" fill="#00C08B" opacity=".6"/></svg><div class="ov"><span>Hackathon night</span></div></div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="gal-item" style="aspect-ratio:1/1;"><svg viewBox="0 0 300 300"><rect width="300" height="300" fill="#FFF3E0"/><circle cx="150" cy="150" r="60" fill="#FFB020" opacity=".7"/></svg><div class="ov"><span>Mentor session</span></div></div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="gal-item" style="aspect-ratio:1/1;"><svg viewBox="0 0 300 300"><rect width="300" height="300" fill="#EDEBFF"/><circle cx="150" cy="150" r="60" fill="#8B7CFF" opacity=".6"/></svg><div class="ov"><span>Demo day</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ BLOG ============ -->
+<section class="section-pad">
+  <div class="container">
+    <div class="row justify-content-between align-items-end mb-5" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="eyebrow">FROM THE BLOG</div>
+        <h2>Notes on learning to code.</h2>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="blog-card">
+          <div class="thumb"><svg viewBox="0 0 300 170"><rect width="300" height="170" fill="#EDEBFF"/><path d="M20 140 L80 90 L140 120 L200 60 L280 100" stroke="#4640DE" stroke-width="3" fill="none"/></svg></div>
+          <div class="body">
+            <div class="cat">CAREER</div>
+            <h5>How to switch careers into tech after 30</h5>
+            <div class="meta"><span><i class="bi bi-calendar3"></i> Jun 12</span><span><i class="bi bi-clock"></i> 6 min read</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="blog-card">
+          <div class="thumb"><svg viewBox="0 0 300 170"><rect width="300" height="170" fill="#E9F9F3"/><rect x="40" y="90" width="30" height="50" fill="#00C08B"/><rect x="90" y="60" width="30" height="80" fill="#4640DE"/><rect x="140" y="100" width="30" height="40" fill="#FFB020"/></svg></div>
+          <div class="body">
+            <div class="cat">DATA SCIENCE</div>
+            <h5>Five Python libraries every analyst should know</h5>
+            <div class="meta"><span><i class="bi bi-calendar3"></i> May 28</span><span><i class="bi bi-clock"></i> 4 min read</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="blog-card">
+          <div class="thumb"><svg viewBox="0 0 300 170"><rect width="300" height="170" fill="#FFF3E0"/><rect x="60" y="50" width="60" height="60" fill="#FFB020" opacity=".7"/><rect x="150" y="70" width="60" height="60" fill="#4640DE" opacity=".5"/></svg></div>
+          <div class="body">
+            <div class="cat">DEVOPS</div>
+            <h5>Docker for beginners: a practical first project</h5>
+            <div class="meta"><span><i class="bi bi-calendar3"></i> May 14</span><span><i class="bi bi-clock"></i> 7 min read</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ FAQ ============ -->
+<section class="section-pad" id="faq" style="background:var(--pc-surface);">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="eyebrow justify-content-center">FAQ</div>
+        <h2>Questions before you enroll.</h2>
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8" data-aos="fade-up">
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Do I need prior coding experience?</button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">No. Our beginner tracks assume zero prior experience. We start with fundamentals before moving into project work.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Are classes live or pre-recorded?</button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">All core classes are live and instructor-led, with recordings made available afterward for review.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">What kind of placement support is included?</button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Live Cohort and Career Track students get resume reviews, mock interviews, and warm introductions to our hiring partner network.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">Can I pay in installments?</button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Yes — every plan can be split into monthly installments, and scholarships are available for eligible students.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">What happens if I fall behind in a live cohort?</button>
+            </h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">You can join catch-up sessions or move to the next batch's equivalent module at no extra cost.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ CTA ============ -->
+<section class="section-pad">
+  <div class="container">
+    <div class="cta-band" data-aos="zoom-in">
+      <div class="row align-items-center g-4 position-relative">
+        <div class="col-lg-8">
+          <h2>Ready to start your tech career?</h2>
+          <p class="mb-0">Book a free counseling call — we'll help you pick the right track.</p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="#contact" class="btn btn-amber">Book Free Call</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ CONTACT ============ -->
+<section class="section-pad" id="contact">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-5" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="eyebrow justify-content-center">CONTACT</div>
+        <h2>Let's talk about your next step.</h2>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-7" data-aos="fade-right">
+        <div class="contact-card">
+          <form id="contactForm" onsubmit="return false;">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label small fw-semibold">Full Name</label>
+                <input type="text" class="form-control" id="cName" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-semibold">Email</label>
+                <input type="email" class="form-control" id="cEmail" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-semibold">Phone</label>
+                <input type="tel" class="form-control" id="cPhone">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label small fw-semibold">Interested Track</label>
+                <select class="form-select" id="cTrack">
+                  <option>Web Development</option>
+                  <option>App Development</option>
+                  <option>Data Science</option>
+                  <option>Cloud &amp; DevOps</option>
+                  <option>Cybersecurity</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-semibold">Message</label>
+                <textarea class="form-control" id="cMsg" rows="4"></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-brand w-100" id="contactSubmit">Send Message</button>
+                <div class="small mt-2" id="contactMsg" style="min-height:18px;"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="col-lg-5" data-aos="fade-left">
+        <div class="map-box mb-3 d-flex align-items-center justify-content-center">
+          <i class="bi bi-geo-alt-fill pin"></i>
+        </div>
+        <div class="d-flex flex-column gap-3">
+          <div class="d-flex gap-3 align-items-start">
+           
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="row g-4 pb-4">
+      <div class="col-lg-4">
+        <div class="footer-brand mb-3">Procode<span style="color:var(--pc-amber);">.</span></div>
+        <p class="small" style="max-width:280px;">A technology training institute helping career-switchers and students become job-ready engineers.</p>
+        <div class="mt-3">
+          <a href="#" class="social-circle"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-circle"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="social-circle"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="social-circle"><i class="bi bi-twitter-x"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Institute</h6>
+        <ul class="list-unstyled d-flex flex-column gap-2 small">
+          <li><a href="#about">About</a></li>
+          <li><a href="#mentors">Mentors</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>Tracks</h6>
+        <ul class="list-unstyled d-flex flex-column gap-2 small">
+          <li><a href="#courses">Web Development</a></li>
+          <li><a href="#courses">Data Science</a></li>
+          <li><a href="#courses">Cloud &amp; DevOps</a></li>
+          <li><a href="#courses">Cybersecurity</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6>Stay Updated</h6>
+        <p class="small">New batches, free workshops, and placement drives.</p>
+        <form class="d-flex" onsubmit="return false;">
+          <input type="email" class="form-control me-2" placeholder="you@email.com" style="background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.12); color:#fff;">
+          <button class="btn btn-amber flex-shrink-0" type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="border-top pt-3 d-flex flex-wrap justify-content-between gap-2 small" style="border-color:rgba(255,255,255,.1) !important;">
+      <span>© 2026 Procode Solution. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+  </div>
+</footer>
+ 
+<button id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+ 
+<!-- Bootstrap Bundle JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="./ai.js"></script>
+</body>
+</html>
+ 

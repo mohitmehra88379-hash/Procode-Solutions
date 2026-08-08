@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Landing Page</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#f5f7ff;
+      color:#222;
+    }
+
+    /* Navbar */
+    header{
+      width:100%;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:#fff;
+      box-shadow:0 2px 10px rgba(0,0,0,0.05);
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:700;
+      color:#4f46e5;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:#333;
+      font-weight:500;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#4f46e5;
+    }
+
+    .btn{
+      padding:12px 24px;
+      background:#4f46e5;
+      color:#fff;
+      border:none;
+      border-radius:30px;
+      cursor:pointer;
+      font-weight:500;
+      transition:0.3s;
+      text-decoration:none;
+      display:inline-block;
+    }
+
+    .btn:hover{
+      background:#372fcf;
+      transform:translateY(-2px);
+    }
+
+    /* Hero Section */
+    .hero{
+      min-height:90vh;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:50px 8%;
+      gap:50px;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      flex:1;
+      min-width:300px;
+    }
+
+    .hero-text h1{
+      font-size:60px;
+      line-height:1.2;
+      margin-bottom:20px;
+    }
+
+    .hero-text h1 span{
+      color:#4f46e5;
+    }
+
+    .hero-text p{
+      font-size:18px;
+      color:#666;
+      margin-bottom:30px;
+      line-height:1.8;
+    }
+
+    .hero-image{
+      flex:1;
+      text-align:center;
+      min-width:300px;
+    }
+
+    .hero-image img{
+      width:100%;
+      max-width:500px;
+    }
+
+    /* Features */
+    .features{
+      padding:80px 8%;
+      background:#fff;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#666;
+    }
+
+    .feature-boxes{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .box{
+      background:#f5f7ff;
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .box:hover{
+      transform:translateY(-10px);
+      box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .box h3{
+      margin:20px 0 10px;
+    }
+
+    .box p{
+      color:#666;
+      line-height:1.7;
+    }
+
+    .icon{
+      font-size:45px;
+    }
+
+    /* Footer */
+    footer{
+      background:#111827;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+
+    /* Responsive */
+    @media(max-width:900px){
+
+      .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+      }
+
+      .hero-text h1{
+        font-size:42px;
+      }
+
+      nav ul{
+        gap:15px;
+      }
+    }
+
+    @media(max-width:600px){
+
+      header{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .hero-text h1{
+        font-size:34px;
+      }
+
+      .section-title h2{
+        font-size:30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">WebNova</div>
+
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="#" class="btn">Get Started</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+
+    <div class="hero-text">
+      <h1>Build Your <span>Dream Website</span> Today</h1>
+
+      <p>
+        Create beautiful, fast and responsive websites with modern
+        design and powerful features. Perfect for startups,
+        businesses and portfolios.
+      </p>
+
+      <a href="#" class="btn">Start Free</a>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Hero Image">
+    </div>
+
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+
+    <div class="section-title">
+      <h2>Our Features</h2>
+      <p>Everything you need to grow your business online.</p>
+    </div>
+
+    <div class="feature-boxes">
+
+      <div class="box">
+        <div class="icon">🚀</div>
+        <h3>Fast Performance</h3>
+        <p>
+          Optimized code and modern technologies for blazing fast speed.
+        </p>
+      </div>
+
+      <div class="box">
+        <div class="icon">📱</div>
+        <h3>Responsive Design</h3>
+        <p>
+          Looks perfect on desktop, tablet and mobile devices.
+        </p>
+      </div>
+
+      <div class="box">
+        <div class="icon">🎨</div>
+        <h3>Modern UI</h3>
+        <p>
+          Clean and professional interface with smooth user experience.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 WebNova. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

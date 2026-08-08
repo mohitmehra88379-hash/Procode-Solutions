@@ -1,0 +1,23 @@
+.body {
+    margin: auto;
+    text-align: center;
+    width: 800px;  
+    font-family: Arial, sans-serif;
+  background-color: #1e1e2f;
+  color: #ffd700;
+}
+
+.box1 {
+    background-color: #0000ff;
+    
+
+}
+
+.box2 {
+    background-color: blue;}
+
+.box3 {
+    gap: 20px;
+    display: flex;
+    text-align: center;
+}

@@ -1,0 +1,110 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: #f5f5f5;
+    }
+
+    /* Navbar */
+    header{
+      width: 100%;
+      background: #111827;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar{
+      max-width: 1200px;
+      margin: auto;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo{
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .nav-menu{
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .nav-menu li a{
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      transition: 0.3s;
+      padding: 8px 14px;
+      border-radius: 6px;
+    }
+
+    .nav-menu li a:hover{
+      background: #2563eb;
+    }
+
+    /* Mobile Buttons */
+    .menu-btn,
+    .close-btn{
+      display: none;
+      color: white;
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px){
+
+      .menu-btn{
+        display: block;
+      }
+
+      .nav-menu{
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: #1f2937;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: 0.4s ease;
+      }
+
+      .nav-menu.active{
+        right: 0;
+      }
+
+      .close-btn{
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 25px;
+      }
+
+      .nav-menu li{
+        margin: 20px 0;
+      }
+
+    }
+
+    /* Demo Section */
+    .hero{
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+      font-weight: bold;
+    }

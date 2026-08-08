@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohit mehra - Professional Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Base configuration utilizing design specifics */
+        body {
+            background-color: #121214;
+            color: #9ca3af;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Custom scrollbar to keep layout premium */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1e;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e5ad53;
+            border-radius: 4px;
+        }
+          h2, .section-heading {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: #ffffff;
+        }
+        .text-accent {
+            color: #f3c26d;
+        }
+        .btn-accent {
+            background-color: #f3c26d;
+            color: #22252a;
+            font-weight: 600;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        .btn-accent:hover {
+            background-color: #e0b05b;
+            color: #22252a;
+        }
+        /* Custom timeline track */
+        .timeline-container {
+            position: relative;
+            border-left: 2px solid #55585d;
+            padding-left: 30px;
+        }
+        .timeline-badge {
+            position: absolute;
+            left: -42px;
+            top: 4px;
+            display: flex;
+            align-items: center;
+        }
+        .timeline-year {
+            background-color: #383c43;
+            color: #a0a5ad;
+            font-size: 0.85rem;
+            padding: 2px 8px;
+            border-radius: 4px;
+        }
+        .timeline-dot {
+            width: 12px;
+            height: 12px;
+            background-color: #f3c26d;
+            border-radius: 50%;
+            margin-left: 10px;
+            box-shadow: 0 0 0 4px rgba(243, 194, 109, 0.2);
+        }
+        /* Contact item style */
+        .contact-box {
+            background-color: #2a2e35;
+            border: 1px solid #3d424a;
+            border-radius: 6px;
+            padding: 12px 20px;
+            color: #a0a5ad;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 260px;
+        }
+    </style>
+</head>
+<body class="py-3 py-md-5">
+
+<div class="container">
+    <div class="p-3 p-sm-4 p-md-5" style="background-color: #232327; border: 1.5px solid rgba(229, 173, 83, 0.2); border-radius: 4px; box-shadow: 0 20px 40px rgba(0,0,0,0.35);">
+        
+        <header class="d-flex justify-content-between align-items-center mb-5 pb-2">
+            <div style="color: #e5ad53; font-size: 1.8rem; font-weight: 700; font-family: 'Playfair Display', serif; line-height: 1;">
+                <span class="pe-2" style="border-left: 3px double #e5ad53; padding-left: 8px;">M</span>
+            </div>
+            <nav class="d-flex gap-3 gap-sm-4" style="font-size: 0.8rem; letter-spacing: 0.5px;">
+                <a href="#about" class="text-white text-decoration-none fw-medium">About</a>
+                <a href="#skills" class="text-white-50 text-decoration-none fw-medium transition">Portfolio</a>
+                <a href="#contact" class="text-white-50 text-decoration-none fw-medium transition">Contact</a>
+            </nav>
+            <div class="position-relative d-none d-sm-block" style="width: 120px;">
+                <input type="text" placeholder="Search" disabled style="background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 4px; font-size: 0.7rem; padding: 4px 24px 4px 10px; color: #9ca3af; width: 100%;">
+                <i class="fa-solid fa-magnifying-glass position-absolute end-0 top-50 translate-middle-y pe-2" style="font-size: 0.65rem; color: rgba(255,255,255,0.25);"></i>
+            </div>
+        </header>
+
+        <section class="row align-items-center mb-5 position-relative g-4">
+            <div class="col-7 position-relative text-start" style="z-index: 2;">
+                <span class="d-block text-white-50 fw-light" style="font-size: 0.75rem; letter-spacing: 3px;">I'M</span>
+                <h1 class="display-6 fw-bold my-1" style="color: #e5ad53; letter-spacing: -0.5px;">Mohit Mehra</h1>
+                <p class="text-white fw-light lh-sm mb-4" style="font-size: 0.85rem; max-width: 240px; color: rgba(255,255,255,0.8) !important;">Web designer & UI UX</p>
+                <a href="#contact" class="btn px-3 py-1-5 fw-medium" style="background-color: transparent; color: #e5ad53; border: 1.5px solid #e5ad53; border-radius: 4px; font-size: 0.75rem; transition: 0.3s;" onmouseover="this.style.backgroundColor='#e5ad53'; this.style.color='#232327';" onmouseout="this.style.backgroundColor='transparent'; this.style.color='#e5ad53';">Contact Me</a>
+            </div>
+            
+            <div class="col-5 position-relative text-end">
+                <div class="position-absolute bottom-0 end-0" style="width: 90%; height: 90%; background: radial-gradient(circle, rgba(229,173,83,0.15) 0%, rgba(0,0,0,0) 70%); z-index: 0; pointer-events: none;"></div>
+                
+                <div class="d-inline-block position-relative overflow-hidden" style="border-radius: 0 0 120px 120px; max-width: 190px; z-index: 1;">
+                    <img src="./WhatsApp Image 2026-05-27 at 10.48.12 PM.jpeg" alt="Ivan Dan Portrait" class="img-fluid" style="filter: grayscale(100%) contrast(115%); display: block;">
+                </div>
+                
+                <div class="d-flex flex-column gap-3 align-items-center position-absolute end-0 bottom-0 mb-2" style="z-index: 3; font-size: 0.75rem; right: -15px !important;">
+                    <div style="width: 1px; height: 40px; background-color: rgba(229, 173, 83, 0.35);"></div>
+                    <a href="#" class="text-white-50 text-decoration-none" style="transition: 0.2s;" onmouseover="this.style.color='#e5ad53'" onmouseout="this.style.color='#9ca3af'"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="text-white-50 text-decoration-none" style="transition: 0.2s;" onmouseover="this.style.color='#e5ad53'" onmouseout="this.style.color='#9ca3af'"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white-50 text-decoration-none" style="transition: 0.2s;" onmouseover="this.style.color='#e5ad53'" onmouseout="this.style.color='#9ca3af'"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="text-white-50 text-decoration-none" style="transition: 0.2s;" onmouseover="this.style.color='#e5ad53'" onmouseout="this.style.color='#9ca3af'"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="mb-5 pt-2">
+            <h2 class="h4 mb-3 text-white fw-semibold" style="letter-spacing: -0.3px;">About</h2>
+            <div class="d-flex align-items-start">
+                <div class="mt-2 me-3 d-none d-sm-block" style="width: 45px; height: 1.5px; background-color: #e5ad53; flex-shrink: 0;"></div>
+                <p class="small m-0 lh-lg text-justify" style="font-size: 0.78rem; color: #a1a1a5; text-align: justify;">
+                   “I am a passionate web designer and frontend developer skilled in HTML, CSS, Bootstrap, Tailwind CSS, and JavaScript. I create responsive, modern, and user-friendly websites with clean and creative designs.”
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="mb-2">
+            <h2 class="h4 text-center mb-4 fw-semibold text-white" style="letter-spacing: -0.3px;">My Skills</h2>
+            
+        <div class="row row-cols-2 row-cols-sm-4 g-4 justify-content-center mb-4">
+                <!-- Python -->
+                <div class="col">
+                    <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                         style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                        <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" style="width: 42px; height: 42px;">
+                        </div>
+                        <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">Python</span>
+                    </div>
+                </div>
+                <!-- Flutter -->
+                <div class="col">
+                    <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                         style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                        <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" style="width: 38px; height: 38px;">
+                        </div>
+                        <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">Flutter</span>
+                    </div>
+                </div>
+                <!-- Ubuntu (Highlighted Active State from image.png) -->
+                <div class="col">
+                    <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                         style="background-color: #ffb75e; border-radius: 20px; aspect-ratio: 1 / 1; box-shadow: 0 10px 30px rgba(255,183,94,0.15);">
+                        <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg" alt="Ubuntu" style="width: 42px; height: 42px; filter: brightness(0.15);">
+                        </div>
+                        <span class="small fw-semibold text-dark" style="font-size: 0.85rem; letter-spacing: 0.3px;">Ubuntu</span>
+                    </div>
+                </div>
+                <!-- Git Source Control -->
+                <div class="col">
+                    <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                         style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                        <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" style="width: 42px; height: 42px;">
+                        </div>
+                        <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">Git Source Control</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ROW 2: 4 Cards Grid (ERPNext, Mongodb, Html & CSS, JavaScript) -->
+            <div class="row row-cols-2 row-cols-sm-4 g-4 justify-content-center mb-4">
+                <!-- ERPNext -->
+                <div class="col">
+                    <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                         style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                        <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                            <div class="d-flex align-items-center justify-content-center fw-bold text-white fs-4" style="width: 40px; height: 40px; background-color: #5d43a6; border-radius: 8px;">E</div>
+                        </div>
+                        <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">ERPNext</span>
+                    </div>
+                </div>
+                <!-- Mongodb -->
+                <div class="col">
+                    <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                         style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                        <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="Mongodb" style="width: 42px; height: 42px;">
+                        </div>
+                        <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">Mongodb</span>
+                    </div>
+                </div>
+                <!-- Html & CSS -->
+                <div class="col">
+                    <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                         style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                    <div class="mb-2 d-flex align-items-center justify-content-center gap-1" style="height: 50px;">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" style="width: 28px; height: 28px;">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" style="width: 28px; height: 28px;">
+                    </div>
+                        <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">Html & CSS</span>
+                    </div>
+                </div>
+                <!-- JavaScript -->
+                <div class="col">
+                    <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                         style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                        <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" style="width: 36px; height: 36px; border-radius: 4px;">
+                        </div>
+                        <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+          <div class="row justify-content-center mb-4">
+                <div class="col-12 col-sm-9">
+                    <div class="row row-cols-2 row-cols-sm-3 g-4 justify-content-center">
+                        <!-- Frappe -->
+                        <div class="col">
+                            <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                                 style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                                <div class="mb-2 d-flex align-items-center justify-content-center fw-bold text-info fs-5" style="height: 50px; font-family: sans-serif; tracking: -1px;">
+                                    Frappe
+                                </div>
+                                <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">Frappe</span>
+                            </div>
+                        </div>
+                        <!-- .Net -->
+                        <div class="col">
+                            <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                                 style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                                <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" alt=".Net" style="width: 42px; height: 42px;">
+                                </div>
+                                <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">.Net</span>
+                            </div>
+                        </div>
+                        <!-- Flask -->
+                        <div class="col">
+                            <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                                 style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                                <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" style="width: 40px; height: 40px; filter: invert(1);">
+                                </div>
+                                <span class="small text-white-50 lh-sm" style="font-size: 0.8rem; letter-spacing: 0.1px;">Flask Microweb Framework</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ROW 4: 2 Cards Offset with Dot Grid Matrix on right (MySql, AWS Server) -->
+            <div class="row justify-content-center">
+                <div class="col-12 col-sm-9 position-relative">
+                    <div class="row row-cols-2 row-cols-sm-3 g-4 justify-content-start">
+                        <!-- MySql -->
+                        <div class="col offset-sm-2">
+                            <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                                 style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                                <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" alt="MySql" style="width: 50px; height: 50px;">
+                                </div>
+                                <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">MySql</span>
+                            </div>
+                        </div>
+                        <!-- AWS Server -->
+                        <div class="col">
+                            <div class="d-flex flex-column align-items-center justify-content-center p-3 text-center border-0" 
+                                 style="background-color: #2c2d32; border-radius: 20px; aspect-ratio: 1 / 1;">
+                                <div class="mb-2 d-flex align-items-center justify-content-center" style="height: 50px;">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="AWS" style="width: 46px; height: 46px; filter: invert(1);">
+                                </div>
+                                <span class="small text-white-50" style="font-size: 0.85rem; letter-spacing: 0.3px;">AWS Server</span>
+                            </div>
+                        </div>
+                    </div>
+                <div class="col d-flex justify-content-center align-items-center pt-2 pt-sm-0">
+                    <div style="display: grid; grid-template-columns: repeat(4, 5px); gap: 10px;">
+                        <span style="width: 5px; height: 5px; background-color: rgba(255, 255, 255, 0.12); border-radius: 50%;"></span>
+                        <span style="width: 5px; height: 5px; background-color: rgba(255, 255, 255, 0.12); border-radius: 50%;"></span>
+                        <span style="width: 5px; height: 5px; background-color: rgba(255, 255, 255, 0.12); border-radius: 50%;"></span>
+                        <span style="width: 5px; height: 5px; background-color: rgba(255, 255, 255, 0.12); border-radius: 50%;"></span>
+                        <span style="width: 5px; height: 5px; background-color: rgba(255, 255, 255, 0.12); border-radius: 50%;"></span>
+                        <span style="width: 5px; height: 5px; background-color: rgba(255, 255, 255, 0.12); border-radius: 50%;"></span>
+                        <span style="width: 5px; height: 5px; background-color: rgba(255, 255, 255, 0.12); border-radius: 50%;"></span>
+                        <span style="width: 5px; height: 5px; background-color: rgba(255, 255, 255, 0.12); border-radius: 50%;"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section class="mb-5 position-relative">
+        <div class="position-absolute top-0 end-0 d-flex flex-wrap" style="width: 40px; opacity: 0.3;">
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+        </div>
+
+        <h2 class="text-center mb-5 text-capitalize" style="font-size: 2.5rem; letter-spacing: 1px;">Portfolio</h2>
+        
+        <div class="row g-4 justify-content-center">
+            <div class="col-12 col-md-4">
+                <div class="ratio ratio-1x1 position-relative overflow-hidden rounded shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=500&q=80" class="object-fit-cover w-100 h-100" alt="Architecture">
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="ratio ratio-1x1 position-relative overflow-hidden rounded shadow-sm bg-dark d-flex align-items-center justify-content-center border border-secondary">
+                    <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=500&q=80" class="object-fit-cover w-100 h-100 position-absolute opacity-25" alt="Laptop">
+                    <div class="position-relative text-center p-3 z-1 d-flex flex-column align-items-center justify-content-center h-100">
+                        <h5 class="fw-semibold mb-1" style="font-size: 1.1rem;">Amazon Scraper</h5>
+                        <p class="text-secondary mb-3" style="font-size: 0.75rem; max-width: 180px;">A simple blog which has user authentication such as Sign Up, Sign In...</p>
+                        <button class="btn btn-accent btn-sm py-1 px-3" style="font-size: 0.75rem;">See More ➔</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="ratio ratio-1x1 position-relative overflow-hidden rounded shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=500&q=80" class="object-fit-cover w-100 h-100" alt="Abstract modern building">
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="ratio ratio-1x1 position-relative overflow-hidden rounded shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=500&q=80" class="object-fit-cover w-100 h-100" alt="Mountain peak">
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="ratio ratio-1x1 position-relative overflow-hidden rounded shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=500&q=80" class="object-fit-cover w-100 h-100" alt="Building exterior">
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="ratio ratio-1x1 position-relative overflow-hidden rounded shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=500&q=80" class="object-fit-cover w-100 h-100" alt="Laptop code">
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <button class="btn btn-accent">View More</button>
+        </div>
+    </section>
+
+    <section class="py-5 px-3 px-md-5 my-5 position-relative" style="background-color: #272a30; border-radius: 8px;">
+        <div class="position-absolute bottom-0 start-0 d-flex flex-wrap translate-middle-x ps-4 pb-4" style="width: 40px; opacity: 0.3;">
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+            <div class="bg-light rounded-circle m-1" style="width:4px; height:4px;"></div>
+        </div>
+
+        <h2 class="mb-5 section-heading" style="font-size: 2.2rem;">Experience</h2>
+
+        <div class="ms-5 pt-2">
+            <div class="timeline-container mb-5">
+                <div class="timeline-badge">
+                    <span class="timeline-year">2026</span>
+                    <span class="timeline-dot"></span>
+                </div>
+                <h4 class="fw-semibold mb-1" style="font-size: 1.25rem;">Web designer</h4>
+                <p class="text-secondary mb-3" style="font-size: 0.9rem;">Scottech, Toledo</p>
+                <p class="text-secondary lh-lg" style="font-size: 0.88rem; text-align: justify; max-width: 680px;">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
+                </p>
+            </div>
+
+            <div class="timeline-container pb-2">
+                <div class="timeline-badge">
+                    <span class="timeline-year">2025</span>
+                    <span class="timeline-dot"></span>
+                </div>
+                <h4 class="fw-semibold mb-1" style="font-size: 1.25rem;">Ui designer</h4>
+                <p class="text-secondary mb-3" style="font-size: 0.9rem;">AutoGrid Systems, Naperville</p>
+                <p class="text-secondary lh-lg" style="font-size: 0.88rem; text-align: justify; max-width: 680px;">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eu turpis molestie, dictum est a, mattis tellus. Sed dignissim, metus nec fringilla accumsan, risus sem sollicitudin lacus, ut interdum tellus elit sed risus. Maecenas eget condimentum velit, sit amet feugiat lectus. Class aptent taciti sociosqu ad litora torquent per conubia nostra.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 my-5">
+        <div class="row align-items-center g-4">
+            <div class="col-12 col-md-6 order-2 order-md-1">
+                <h2 class="mb-4 section-heading" style="font-size: 2.2rem;">Testimonial</h2>
+                <div class="ps-3 border-start border-warning" style="border-width: 2px !important;">
+                    <p class="text-secondary lh-lg mb-4" style="font-size: 0.95rem; text-align: justify;">
+                        The <span class="text-accent fw-medium">design quality</span>, flexibility, documentation and support are all absolutely <span class="text-accent fw-medium">excellent</span>. I buy the Avada theme for all my clients, knowing that whatever they require, Avada will be able to deliver.
+                    </p>
+                    <h5 class="fw-bold mb-0" style="font-size: 1rem;">Mohit Mehra</h5>
+                    <small class="text-muted" style="font-size: 0.8rem;">Web designer</small>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 order-1 order-md-2 d-flex justify-content-center justify-content-md-end">
+                <div class="position-relative p-4 rounded-4" style="background-color: #f3c26d; width: 100%; max-width: 340px; aspect-ratio: 1.15;">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" 
+                         class="position-absolute bottom-0 start-50 translate-middle-x object-fit-cover rounded-bottom" 
+                         style="width: 85%; height: 115%; object-position: top;" 
+                         alt="Client portrait">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="my-5" style="border-color: #3d424a;">
+
+    <section class="text-center py-4">
+        <h2 class="mb-5 section-heading" style="font-size: 2rem;">Contact Me</h2>
+        
+        <div class="d-flex flex-wrap gap-3 justify-content-center mb-4">
+            <div class="contact-box">
+                <i class="bi bi-envelope-fill me-3 text-secondary"></i> mohitmehra88379@gmail.com
+            </div>
+            <div class="contact-box">
+                <i class="bi bi-telephone-fill me-3 text-secondary"></i> (91) 91-15-13-90-80
+            </div>
+        </div>
+        <div class="d-flex justify-content-center mb-5">
+            <div class="contact-box">
+                <i class="bi bi-geo-alt-fill me-3 text-secondary"></i> pathankot, india
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-center gap-4 mb-5 fs-5 text-secondary">
+            <a href="#" class="text-reset text-decoration-none"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-reset text-decoration-none"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="text-reset text-decoration-none"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="text-reset text-decoration-none"><i class="bi bi-whatsapp"></i></a>
+        </div>
+
+        <p class="fst-italic text-accent" style="font-family: 'Playfair Display', serif; font-size: 1.2rem; letter-spacing: 0.5px;">
+            "Thanks for Scrolling"
+        </p>
+    </section>
+
+</div>
+
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

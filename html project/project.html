@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Three Top / Two Bottom Boxes</title>
+  <style>
+    .row {
+      display: flex;
+      justify-content: center; 
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    .box {
+      flex: 1;          
+      min-width: 150px;  
+      padding: 16px;
+      border-radius: 8px;
+      color: #333;
+    }
+    .box1 { background: #F5D27F; }
+    .box2 { background: #E782A8; }
+    .box3 { background: #A3CFD9; }
+    .box4 { background: #3EDFC0; }
+    .box5 { background: #A4508B; }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <div class="box box1">
+      <h2>London</h2>
+      <p>London is the capital city of England.</p>
+      <p>London has over 9 million inhabitants.</p>
+    </div>
+    <div class="box box2">
+      <h2>Oslo</h2>
+      <p>Oslo is the capital city of Norway.</p>
+      <p>Oslo has over 700,000 inhabitants.</p>
+    </div>
+    <div class="box box3">
+      <h2>Rome</h2>
+      <p>Rome is the capital city of Italy.</p>
+      <p>Rome has over 4 million inhabitants.</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="box box4">
+      <h2>box no4</h2>
+      <p>this is contain 50% area</p>
+    </div>
+    <div class="box box5">
+      <h2>box5</h2>
+      <p>this is contain 50% area</p>
+    </div>
+  </div>
+
+</body>
+</html>

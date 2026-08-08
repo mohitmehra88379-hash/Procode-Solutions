@@ -1,0 +1,154 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.top-info {
+    background: #006f63;
+    color: white;
+    text-align: right;
+    padding: 10px 40px;
+    font-size: 14px;
+}
+
+.top-info span {
+    margin-left: 20px;
+}
+
+.navbar {
+    background: #008f7a;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.menu .active {
+    border-bottom: 2px solid white;
+}
+
+.icons span {
+    margin-left: 8px;
+    font-size: 16px;
+}
+
+.hero {
+    background: #008f7a;
+    padding: 80px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.hero-left {
+    width: 45%;
+}
+
+.hero-left h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.hero-left p {
+    font-size: 18px;
+    line-height: 26px;
+}
+
+.hero-btns {
+    margin-top: 25px;
+}
+
+.btn1 {
+    background: white;
+    color: #008f7a;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn2 {
+    background: transparent;
+    border: 2px solid white;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.hero-right img {
+    width: 380px;
+}
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 0 80px;
+    background: #00897b;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background: #009c86;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+    font-size: 18px;
+}
+
+.box img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-left, .hero-right {
+        width: 100%;
+    }
+
+    .features {
+        flex-wrap: wrap;
+    }
+}

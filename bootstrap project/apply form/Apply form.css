@@ -1,0 +1,92 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url(phtos/project\ p.jpg);
+}
+
+.container {
+  width: 350px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.form-header {
+  background: linear-gradient(to bottom, #00695c, #004d40);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+}
+
+.form-header h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.logo {
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  border: 2px solid #fff;
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 50%;
+}
+
+.apply-form {
+  padding: 20px;
+}
+
+.form-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-group input,
+textarea {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.full-width textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 60px;
+}
+
+
+.submit-btn {
+  width: 100%;
+  background-color: #004d40;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #00332c;
+}

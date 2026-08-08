@@ -1,0 +1,120 @@
+/* Smooth Scroll */
+html{
+    scroll-behavior: smooth;
+}
+
+/* Global Transition */
+*{
+    transition: all 0.3s ease;
+}
+
+/* Navbar Links */
+nav a:hover{
+    color: #e56a54 !important;
+    transform: translateY(-2px);
+}
+
+/* Logo Hover */
+header a:first-child:hover{
+    transform: scale(1.1);
+}
+
+/* Phone Button */
+.bi-telephone{
+    transition: all 0.3s ease;
+}
+
+.bi-telephone:hover{
+    color: #e56a54;
+    transform: rotate(15deg);
+}
+
+/* Hero Image Animation */
+img{
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+/* Service Cards Hover */
+.d-flex.align-items-center.mb-4,
+.d-flex.align-items-center{
+    cursor: pointer;
+}
+
+.d-flex.align-items-center.mb-4:hover,
+.d-flex.align-items-center:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12) !important;
+}
+
+/* Stats Hover */
+.col-6 h3:hover{
+    color: #e56a54;
+    transform: scale(1.1);
+}
+
+/* Timeline Hover */
+.row.mb-0:hover{
+    transform: translateX(10px);
+}
+
+/* Portfolio Cards */
+.col-md-4 > div{
+    transition: all 0.4s ease;
+}
+
+.col-md-4 > div:hover{
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Testimonial Card */
+.card-center:hover{
+    transform: scale(1.05);
+}
+
+/* Footer Links */
+ul li a:hover{
+    color: #e56a54 !important;
+    padding-left: 10px;
+}
+
+/* Buttons Hover */
+a:hover{
+    transition: all 0.3s ease;
+}
+
+/* Fade Animation */
+.fade-up{
+    animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section Animation */
+section{
+    animation: fadeUp 1s ease;
+}
+.portfolio-card:hover{
+    transform: translateY(-15px) scale(1.03);
+}

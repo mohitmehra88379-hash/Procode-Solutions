@@ -1,0 +1,92 @@
+/* =========================================
+   Tablet / Small Desktop (Max-width: 1024px)
+   ========================================= */
+@media (max-width: 1024px) {
+    .top-banner {
+        padding: 12rem 0 6rem;
+    }
+    h1 {
+        font-size: 2.8rem;
+    }
+}
+
+/* =========================================
+   Tablets (Max-width: 991px)
+   *Matches Bootstrap's 'lg' breakpoint where the navbar collapses*
+   ========================================= */
+@media (max-width: 991px) {
+    /* Give the mobile menu a background so it doesn't overlap text */
+    .navigation-wrap .navbar-nav {
+        background-color: var(--white-colour);
+        padding: 1rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 0.125rem 1.75rem 0 rgb(0, 0, 0 / 9%);
+        margin-top: 1rem;
+    }
+    
+    .navigation-wrap .main-btn {
+        margin-left: 0;
+        margin-top: 1rem;
+        width: max-content;
+    }
+
+    .top-banner {
+        padding: 10rem 0 5rem;
+    }
+
+    .text-content {
+        width: 90%;
+    }
+}
+
+/* =========================================
+   Mobile Phones (Max-width: 767px)
+   ========================================= */
+@media (max-width: 767px) {
+    /* Shrink the giant headers */
+
+    
+    h1 {
+        
+        font-size: 2.2rem;
+        margin-bottom: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+        line-height: 2.5rem;
+    }
+
+    /* Reduce vertical spacing */
+    .wrapper {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    /* Center align the hero section for mobile */
+    .top-banner {
+        padding: 8rem 0 4rem;
+        text-align: center;
+    }
+
+    /* Make buttons full width on small screens so they are easy to tap */
+    .top-banner .main-btn, 
+    .top-banner .white-btn {
+        width: 100%;
+        margin-left: 0 !important;
+        margin-top: 1rem;
+    }
+
+    .text-content {
+        width: 100%;
+    }
+    
+    /* Tighten up the gap between the stacked counter numbers */
+    .counter-section .mb-5 {
+        margin-bottom: 2rem !important;
+    }
+    .story-section{
+        height: auto;
+        padding: 3rem 0;
+    }
+}

@@ -1,0 +1,43 @@
+.navbar-brand:hover{
+    color: white
+}
+
+.nav-link:hover{
+    color: #fff;
+}
+.kiran:hover{
+    color: #fff;
+}
+.btn:hover{
+ 
+    transform: translateX(10px);
+}
+.btn{
+     transition: all .50s ease;
+       border: 2px solid black;
+}
+.img-fluid{
+     transition: all .50s ease;
+}
+.img-fluid:hover{
+ transform: translateX(10px);
+}
+.card-title:hover{
+    color: #fff;
+}
+.card-text:hover{
+    color: #fff;
+}
+.text:hover{
+    color: darkgoldenrod;
+}
+
+@media (max-width:768px) {
+    .container{
+        width: 100%;
+    }
+    .img-sec{
+        margin-top: 100px;
+    }
+}
+

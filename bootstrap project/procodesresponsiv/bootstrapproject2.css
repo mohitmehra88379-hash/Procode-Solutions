@@ -1,0 +1,11 @@
+body {
+    background-color:white !important;
+}
+@media (max-width: 768px){
+    .card1{ width: 50% !important;}
+     }
+
+@media (max-width: 420px){
+    .card1{ width: 100% !important;}
+
+}

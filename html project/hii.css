@@ -1,0 +1,7 @@
+table, th, td {
+  border: 10pxsolid black;
+  border-style:ridge;
+}
+th,td{
+  background-color: #96D4D4;
+}
